@@ -1,0 +1,25 @@
+baseURL = "https://bachduongsolutions.github.io/"
+locale = "en-US"
+title = "ScaleFile — Smart Scale to .FIT & .CSV"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "RSS"]
+
+[params]
+  brand = "ScaleFile"
+  developer = "Bach Duong Solutions"
+  studio = "PineTree Studio"
+  tagline = "Smart Scale to .FIT & .CSV — Ready for Garmin Import"
+  description = "Connect compatible BLE smart scales (Xiaomi, Renpho, FitIndex, Eufy, Beurer, OKOK), view full body composition offline, and export standard .FIT & .CSV files ready to import into Garmin Connect."
+  supportEmail = "support@pinetreestudio.com"
+
+  # Store & APK Download Links (update anytime in one place)
+  playStoreUrl = "https://play.google.com/store/apps/details?id=com.pinetreestudio.scalefile"
+  appStoreUrl = ""
+  personalApkUrl = "https://drive.google.com/file/d/1jf7SXYFAnEhg1OEBtUWwv8_VsJz_VJsE/view?usp=sharing"
+  personalApkVersion = "v1.0.0"
+  personalApkMinAndroid = "Android 8.0+ (API 26)"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true

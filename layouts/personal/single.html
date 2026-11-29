@@ -1,0 +1,52 @@
+{{ define "main" }}
+<section class="page-shell">
+  <div class="container">
+    <div class="glass-card prose-card edition-personal" style="margin-bottom: 28px;">
+      <div class="pill-row">
+        <span class="pill pill-green">Android Direct APK &bull; {{ .Site.Params.personalApkVersion }}</span>
+        <span class="pill pill-cyan">Auto-Sync to Garmin Connect</span>
+      </div>
+      <h1>ScaleFile Personal (ScaleSync)</h1>
+      <p class="hero-lead" style="max-width: 100%; margin-bottom: 10px;">
+        The power-user Android edition designed for athletes who want <strong>automatic hands-free upload</strong> from Xiaomi, Renpho, FitIndex, Eufy, OKOK, Beurer, and standard BLE smart scales straight to Garmin Connect—plus full <code>.FIT</code> &amp; <code>.CSV</code> export.
+      </p>
+
+      <div class="btn-group">
+        <a href="{{ .Site.Params.personalApkUrl }}" class="btn btn-green" target="_blank" rel="noopener">
+          ⬇ Download ScaleFile Personal APK ({{ .Site.Params.personalApkVersion }})
+        </a>
+        <a href="{{ "" | relURL }}" class="btn btn-glass">
+          ← Back to ScaleFile Overview
+        </a>
+      </div>
+
+      <p class="page-meta" style="margin-top: 16px; margin-bottom: 0;">
+        Requires {{ .Site.Params.personalApkMinAndroid }} &middot; Package: <code>com.miscale.garmin</code> &middot; Installs cleanly alongside ScaleFile Play Store edition.
+      </p>
+    </div>
+
+    <article class="glass-card prose-card">
+      <h2>How to Install the APK on Android</h2>
+      <div class="steps-grid">
+        <div class="step-box">
+          <span class="step-num">1</span>
+          <h4>Download APK</h4>
+          <p>Tap the green <strong>Download APK</strong> button above to save the signed Android package to your phone.</p>
+        </div>
+        <div class="step-box">
+          <span class="step-num">2</span>
+          <h4>Allow Unknown Apps</h4>
+          <p>Open the downloaded <code>.apk</code> file. If prompted, enable <em>Install unknown apps</em> for your browser or Files app.</p>
+        </div>
+        <div class="step-box">
+          <span class="step-num">3</span>
+          <h4>Sign In &amp; Weigh In</h4>
+          <p>Sign in to Garmin Connect inside Settings (supports MFA), tap <strong>Start BLE Scale Scan</strong>, and step onto your scale.</p>
+        </div>
+      </div>
+
+      {{ .Content }}
+    </article>
+  </div>
+</section>
+{{ end }}

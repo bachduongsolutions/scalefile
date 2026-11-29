@@ -1,0 +1,243 @@
+{{ define "main" }}
+<!-- Hero Section -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="pill-row">
+        <span class="pill pill-cyan">.FIT for Garmin Import</span>
+        <span class="pill pill-green">100% Offline &bull; BLE</span>
+        <span class="pill pill-pink">Android &amp; iOS</span>
+      </div>
+
+      <h1>
+        Your Smart Scale.<br />
+        <span class="gradient-text">Clean .FIT &amp; .CSV Exports.</span>
+      </h1>
+
+      <p class="hero-lead">
+        <strong>ScaleFile</strong> connects directly to popular Bluetooth Low Energy (BLE) smart scales, captures full body composition in real time, and exports standard <code>.FIT</code> files ready to import into <strong>Garmin Connect</strong>—with zero cloud accounts.
+      </p>
+
+      <div class="btn-group">
+        <a href="{{ .Site.Params.playStoreUrl }}" class="btn btn-primary" target="_blank" rel="noopener">
+          Get on Google Play
+        </a>
+        <a href="{{ "personal/" | relURL }}" class="btn btn-green">
+          ScaleFile Personal (APK)
+        </a>
+        <a href="{{ "#scales" | relURL }}" class="btn btn-glass">
+          Supported Scales
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <strong>10+ Metrics</strong>
+          <span>Weight, Fat %, Muscle, Water, BMR</span>
+        </div>
+        <div class="stat-item">
+          <strong>5 Protocols</strong>
+          <span>Xiaomi, Renpho, Eufy, OKOK, SIG</span>
+        </div>
+        <div class="stat-item">
+          <strong>0 Cloud Lock-in</strong>
+          <span>100% Local-First Privacy</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="phone-frame phone-primary">
+        <img src="{{ "images/screen-overview.png" | relURL }}" alt="ScaleFile Overview Dark Mode Dashboard" width="245" height="544" fetchpriority="high" />
+      </div>
+      <div class="phone-frame phone-secondary" aria-hidden="true">
+        <img src="{{ "images/screen-weighing.png" | relURL }}" alt="ScaleFile Live Weighing Modal" width="245" height="544" loading="lazy" decoding="async" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Feature Graphic Showcase -->
+<section class="banner-showcase">
+  <div class="container">
+    <div class="glass-card banner-card">
+      <img src="{{ "images/feature-graphic.png" | relURL }}" alt="ScaleFile — Smart Scale to .FIT & .CSV" width="1024" height="500" loading="lazy" decoding="async" />
+    </div>
+  </div>
+</section>
+
+<!-- Features Bento Grid -->
+<section class="section" id="features">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">Built for Athletes &amp; Privacy</span>
+      <h2>Everything your smart scale should do—without subscriptions</h2>
+      <p>Designed with a dark-first glassmorphic fitness UI so every morning weigh-in is effortless, fast, and completely yours.</p>
+    </div>
+
+    <div class="bento-grid">
+      <article class="glass-card feature-card">
+        <div class="feature-icon icon-cyan">⚡</div>
+        <h3>Full-Screen Live Weigh-In</h3>
+        <p>Step onto your scale and watch a full-screen glowing ring track weight stabilization and bioelectrical impedance (BIA) automatically.</p>
+      </article>
+
+      <article class="glass-card feature-card">
+        <div class="feature-icon icon-green">📤</div>
+        <h3>Import Weight to Garmin (.FIT)</h3>
+        <p>Export a single weigh-in or batch-export your entire history into one standard <code>.FIT</code> weight file ready for Garmin Connect Web Import Data.</p>
+      </article>
+
+      <article class="glass-card feature-card">
+        <div class="feature-icon icon-pink">📊</div>
+        <h3>10+ Body Composition Metrics</h3>
+        <p>Calculate BMI, Body Fat %, Muscle Mass, Hydration %, Bone Mass, Visceral Fat, Basal Metabolism (BMR), Metabolic Age, and Physique Rating.</p>
+      </article>
+
+      <article class="glass-card feature-card">
+        <div class="feature-icon icon-cyan">📑</div>
+        <h3>Clean .CSV Spreadsheet Export</h3>
+        <p>Export chronological UTF-8 <code>.CSV</code> logs for Excel, Apple Numbers, Google Sheets, or personal long-term backups in one tap.</p>
+      </article>
+
+      <article class="glass-card feature-card">
+        <div class="feature-icon icon-green">🔒</div>
+        <h3>100% Local-First Privacy</h3>
+        <p>No mandatory sign-up, no developer servers. Your measurements stay strictly on your phone and can be erased anytime in one tap.</p>
+      </article>
+
+      <article class="glass-card feature-card">
+        <div class="feature-icon icon-pink">🌙</div>
+        <h3>Native Dark &amp; Light Mode</h3>
+        <p>Crafted in native Kotlin (Jetpack Compose) and Swift (SwiftUI) with smooth weight trend charts, activity rings, and tap-to-inspect history.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Supported Scales -->
+<section class="section" id="scales">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">Universal Compatibility</span>
+      <h2>Works with the most popular BLE smart scales</h2>
+      <p>Automatic protocol detection across passive BLE broadcast scales and standard Bluetooth GATT scales—no manual setup required.</p>
+    </div>
+
+    <div class="scales-grid">
+      <div class="glass-card scale-card">
+        <span class="protocol-tag">0x181D &bull; 0x181B</span>
+        <h3>Xiaomi Mi Scale</h3>
+        <p>Mi Smart Scale 1 &amp; 2, Mi Body Composition Scale 1 &amp; 2 (no pairing required).</p>
+      </div>
+
+      <div class="glass-card scale-card">
+        <span class="protocol-tag">QN-Scale &bull; 0xFFE0</span>
+        <h3>Renpho &amp; FitIndex</h3>
+        <p>Renpho (ES-CS20M, Elis 1), FitIndex (ES-26M), Arboleaf, Wyze Scale, Kamtron, Sencor.</p>
+      </div>
+
+      <div class="glass-card scale-card">
+        <span class="protocol-tag">BLE Broadcast</span>
+        <h3>Eufy (Anker)</h3>
+        <p>Eufy Smart Scale C1 (T9146), P1 (T9147), and P2 series passive BLE broadcasts.</p>
+      </div>
+
+      <div class="glass-card scale-card">
+        <span class="protocol-tag">Chipsea &bull; OKOK</span>
+        <h3>OKOK / Yoda / Senssun</h3>
+        <p>OKOK International, Yoda0/Yoda1, Senssun, HealthKeep, and Chipsea OEM scales.</p>
+      </div>
+
+      <div class="glass-card scale-card">
+        <span class="protocol-tag">Bluetooth SIG Standard</span>
+        <h3>Beurer, Medisana &amp; More</h3>
+        <p>Standard GATT <code>0x2A9D</code> / <code>0x2A9C</code> scales: Beurer, Medisana, Soehnle, Omron, Withings, Sanitas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Screenshot Gallery -->
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">Interface Preview</span>
+      <h2>Sleek dark-mode fitness experience</h2>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="glass-card gallery-item">
+        <img src="{{ "images/screen-overview.png" | relURL }}" alt="Overview Dashboard" loading="lazy" decoding="async" />
+        <span>Overview</span>
+      </div>
+      <div class="glass-card gallery-item">
+        <img src="{{ "images/screen-weighing.png" | relURL }}" alt="Live Weighing Modal" loading="lazy" decoding="async" />
+        <span>Live Weigh-In</span>
+      </div>
+      <div class="glass-card gallery-item">
+        <img src="{{ "images/screen-history.png" | relURL }}" alt="Weight History Logs" loading="lazy" decoding="async" />
+        <span>Weight Logs</span>
+      </div>
+      <div class="glass-card gallery-item">
+        <img src="{{ "images/screen-detail.png" | relURL }}" alt="Weigh-In Details" loading="lazy" decoding="async" />
+        <span>Body Details</span>
+      </div>
+      <div class="glass-card gallery-item">
+        <img src="{{ "images/screen-settings.png" | relURL }}" alt="Settings and Body Profile" loading="lazy" decoding="async" />
+        <span>Profile &amp; Scales</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Editions Comparison + Personal APK Highlight -->
+<section class="section" id="editions">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">Choose Your Edition</span>
+      <h2>ScaleFile Store vs. ScaleFile Personal (APK)</h2>
+      <p>Use the official Play Store edition for 100% offline <code>.FIT</code>/<code>.CSV</code> export, or sideload <strong>ScaleFile Personal</strong> on Android for direct automatic Garmin Connect upload.</p>
+    </div>
+
+    <div class="compare-grid">
+      <div class="glass-card edition-card">
+        <div><span class="pill pill-cyan">Google Play &amp; App Store</span></div>
+        <h3>ScaleFile</h3>
+        <p class="edition-desc">Official Store edition built for strict local-first privacy with single &amp; batch <code>.FIT</code> / <code>.CSV</code> file export.</p>
+        <ul class="check-list">
+          <li>Multi-brand BLE smart scales (Xiaomi, Renpho, Eufy, OKOK, Beurer...)</li>
+          <li>Full-screen Live Weighing Modal &amp; 10+ body composition metrics</li>
+          <li>Export <code>.FIT</code> files ready for Garmin Connect Web Import</li>
+          <li>Export <code>.CSV</code> spreadsheets for Excel &amp; Google Sheets</li>
+          <li>Zero cloud login required — 100% offline data storage</li>
+        </ul>
+        <a href="{{ .Site.Params.playStoreUrl }}" class="btn btn-primary" target="_blank" rel="noopener">
+          Download on Google Play
+        </a>
+      </div>
+
+      <div class="glass-card edition-card edition-personal">
+        <div><span class="pill pill-green">Direct Android APK &bull; {{ .Site.Params.personalApkVersion }}</span></div>
+        <h3>ScaleFile Personal (ScaleSync)</h3>
+        <p class="edition-desc">Power-user Android APK edition with built-in direct Garmin Connect sync right after you step off the scale.</p>
+        <ul class="check-list">
+          <li>Everything in ScaleFile Store (all multi-brand BLE scales + .FIT/.CSV)</li>
+          <li><strong>Auto-Sync directly to Garmin Connect</strong> via encrypted OAuth session</li>
+          <li>Supports Garmin 2FA / MFA verification seamlessly</li>
+          <li>One-tap manual retry &amp; sync status badges in History</li>
+          <li>Direct APK install ({{ .Site.Params.personalApkMinAndroid }})</li>
+        </ul>
+        <div class="btn-group" style="margin-top: 0;">
+          <a href="{{ .Site.Params.personalApkUrl }}" class="btn btn-green" target="_blank" rel="noopener">
+            ⬇ Download APK ({{ .Site.Params.personalApkVersion }})
+          </a>
+          <a href="{{ "personal/" | relURL }}" class="btn btn-glass">
+            Install Guide
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}

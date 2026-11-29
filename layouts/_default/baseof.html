@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#060B16" />
+  <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} — {{ .Site.Params.brand }}{{ end }}</title>
+  <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} — {{ .Site.Params.brand }}{{ end }}" />
+  <meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}" />
+  <meta property="og:image" content="{{ "images/feature-graphic.png" | absURL }}" />
+  <meta property="og:url" content="{{ .Permalink }}" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="{{ "images/feature-graphic.png" | absURL }}" />
+
+  <link rel="icon" type="image/png" href="{{ "images/icon.png" | relURL }}" />
+  <link rel="apple-touch-icon" href="{{ "images/icon.png" | relURL }}" />
+  <link rel="stylesheet" href="{{ "css/style.css" | relURL }}" />
+</head>
+<body>
+  <!-- Ambient Background Glow Orbs -->
+  <div class="bg-orb bg-orb-cyan" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-green" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-pink" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="container nav-inner" aria-label="Primary Navigation">
+      <a href="{{ "" | relURL }}" class="brand">
+        <img src="{{ "images/icon.png" | relURL }}" alt="ScaleFile Icon" class="brand-icon" width="36" height="36" />
+        <span class="brand-text">
+          <strong>ScaleFile</strong>
+          <small>by {{ .Site.Params.developer }}</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" onclick="toggleNav(this)">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="{{ "#features" | relURL }}">Features</a>
+        <a href="{{ "#scales" | relURL }}">Supported Scales</a>
+        <a href="{{ "personal/" | relURL }}" class="nav-pill-personal">Personal APK</a>
+        <a href="{{ "support/" | relURL }}">Support</a>
+        <a href="{{ "privacy-policy/" | relURL }}">Privacy Policy</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    {{ block "main" . }}{{ end }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand">
+          <img src="{{ "images/icon.png" | relURL }}" alt="ScaleFile Icon" class="brand-icon" width="32" height="32" loading="lazy" />
+          <span class="brand-text">
+            <strong>ScaleFile</strong>
+            <small>{{ .Site.Params.tagline }}</small>
+          </span>
+        </div>
+        <p class="footer-disclaimer">
+          ScaleFile is an independent BLE smart scale utility developed by {{ .Site.Params.developer }} ({{ .Site.Params.studio }}) and is not affiliated with, endorsed by, or sponsored by Garmin, Xiaomi, Renpho, Eufy, or other scale manufacturers.
+        </p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Product</h4>
+          <a href="{{ "" | relURL }}">Overview</a>
+          <a href="{{ "#features" | relURL }}">Features</a>
+          <a href="{{ "#scales" | relURL }}">Supported Scales</a>
+          <a href="{{ "personal/" | relURL }}">ScaleFile Personal (APK)</a>
+        </div>
+        <div>
+          <h4>Legal &amp; Help</h4>
+          <a href="{{ "privacy-policy/" | relURL }}">Privacy Policy</a>
+          <a href="{{ "support/" | relURL }}">Support &amp; FAQ</a>
+          <a href="mailto:{{ .Site.Params.supportEmail }}">Contact Us</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; {{ now.Format "2006" }} {{ .Site.Params.developer }}. All rights reserved.</span>
+      <span class="footer-badges">100% Local-First &middot; Built with Hugo</span>
+    </div>
+  </footer>
+
+  <script>
+    function toggleNav(btn) {
+      const links = document.getElementById('navLinks');
+      const open = links.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+  </script>
+</body>
+</html>
