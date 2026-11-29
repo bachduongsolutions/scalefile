@@ -5,7 +5,7 @@ description: "Get help with ScaleFile, importing .FIT files into Garmin Connect,
 url: "/support/"
 ---
 
-Need help with **ScaleFile** or **ScaleFile Personal**? Check the quick guide below or email us anytime at [support@pinetreestudio.com](mailto:support@pinetreestudio.com).
+Need help with **ScaleFile** or **ScaleFile Personal**? Check the quick guide below or email us anytime at [bachduongsolutions+scalefile@gmail.com](mailto:bachduongsolutions+scalefile@gmail.com).
 
 ## How to Weigh In
 
@@ -31,6 +31,6 @@ Need help with **ScaleFile** or **ScaleFile Personal**? Check the quick guide be
 
 ## Contact & Legal
 
-- Email: [support@pinetreestudio.com](mailto:support@pinetreestudio.com)
+- Email: [bachduongsolutions+scalefile@gmail.com](mailto:bachduongsolutions+scalefile@gmail.com)
 - [Privacy Policy](../privacy-policy/)
 - [ScaleFile Personal APK](../personal/)

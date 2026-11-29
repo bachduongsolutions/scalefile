@@ -32,4 +32,4 @@ You can delete individual weigh-in records at any time from the **History** tab,
 
 ## 6. Contact Us
 
-If you have any questions about this Privacy Policy, please contact us at [support@pinetreestudio.com](mailto:support@pinetreestudio.com).
+If you have any questions about this Privacy Policy, please contact us at [bachduongsolutions+scalefile@gmail.com](mailto:bachduongsolutions+scalefile@gmail.com).

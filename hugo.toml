@@ -10,7 +10,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
   studio = "PineTree Studio"
   tagline = "Smart Scale to .FIT & .CSV — Ready for Garmin Import"
   description = "Connect compatible BLE smart scales (Xiaomi, Renpho, FitIndex, Eufy, Beurer, OKOK), view full body composition offline, and export standard .FIT & .CSV files ready to import into Garmin Connect."
-  supportEmail = "support@pinetreestudio.com"
+  supportEmail = "bachduongsolutions+scalefile@gmail.com"
 
   # Store & APK Download Links (update anytime in one place)
   playStoreUrl = "https://play.google.com/store/apps/details?id=com.pinetreestudio.scalefile"
