@@ -1,13 +1,13 @@
 ---
-title: "ScaleFile Personal (ScaleSync) — Direct Android APK"
-description: "Download ScaleFile Personal (ScaleSync) APK for Android with automatic Garmin Connect weight & body composition sync."
+title: "ScaleFile Personal (AutoSync) — Direct Android APK"
+description: "Download ScaleFile Personal (AutoSync) APK for Android with automatic Garmin Connect weight & body composition sync."
 url: "/personal/"
 type: "personal"
 ---
 
 ## What Makes ScaleFile Personal Different?
 
-Because Google Play policies restrict third-party direct login integrations, **ScaleFile Personal (ScaleSync)** is distributed directly as a standalone Android APK on our website.
+Because Google Play policies restrict third-party direct login integrations, **ScaleFile Personal (AutoSync)** is distributed directly as a standalone Android APK on our website.
 
 - **Direct Garmin Connect Auto-Sync:** Automatically uploads your weight, BMI, body fat %, muscle mass, bone mass, hydration %, visceral fat, and BMR to Garmin Connect seconds after your scale locks in.
 - **Encrypted Local Session:** Your Garmin OAuth tokens are stored securely on-device using Android's `EncryptedSharedPreferences` (Keystore-backed). Credentials are sent directly from your phone to Garmin—never through any third-party server.

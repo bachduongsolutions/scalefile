@@ -1,7 +1,7 @@
 ---
 title: "Privacy Policy — ScaleFile"
 subtitle: "Effective Date: November 28, 2026 · Developer: Bach Duong Solutions (PineTree Studio)"
-description: "Privacy Policy for ScaleFile (com.pinetreestudio.scalefile) and ScaleFile Personal (com.miscale.garmin)."
+description: "Privacy Policy for ScaleFile (com.pinetreestudio.scalefile) and ScaleFile Personal (com.pinetreestudio.scalefile.personal)."
 url: "/privacy-policy/"
 ---
 
