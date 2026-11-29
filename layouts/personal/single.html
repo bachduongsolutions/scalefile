@@ -1,9 +1,9 @@
 {{ define "main" }}
 <section class="page-shell">
   <div class="container">
-    <div class="glass-card prose-card edition-personal" style="margin-bottom: 28px;">
+    <div class="glass-card prose-card edition-personal hero-anim" style="margin-bottom: 28px;">
       <div class="pill-row">
-        <span class="pill pill-green">Android Direct APK &bull; {{ .Site.Params.personalApkVersion }}</span>
+        <span class="pill pill-green"><span class="live-dot" aria-hidden="true"></span> Android Direct APK &bull; {{ .Site.Params.personalApkVersion }}</span>
         <span class="pill pill-cyan">Auto-Sync to Garmin Connect</span>
       </div>
       <h1>ScaleFile Personal (ScaleSync)</h1>
@@ -13,7 +13,10 @@
 
       <div class="btn-group">
         <a href="{{ .Site.Params.personalApkUrl }}" class="btn btn-green" target="_blank" rel="noopener">
-          ⬇ Download ScaleFile Personal APK ({{ .Site.Params.personalApkVersion }})
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M17.6 9.48l1.84-3.18a.49.49 0 0 0-.18-.67.49.49 0 0 0-.67.18l-1.86 3.22a11.35 11.35 0 0 0-9.46 0L5.41 5.81a.49.49 0 0 0-.67-.18.49.49 0 0 0-.18.67L6.4 9.48A10.78 10.78 0 0 0 1 18.5h22a10.78 10.78 0 0 0-5.4-9.02zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/>
+          </svg>
+          Download ScaleFile Personal APK ({{ .Site.Params.personalApkVersion }})
         </a>
         <a href="{{ "" | relURL }}" class="btn btn-glass">
           ← Back to ScaleFile Overview
