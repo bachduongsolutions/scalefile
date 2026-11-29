@@ -1,4 +1,4 @@
-baseURL = "https://bachduongsolutions.github.io/"
+baseURL = "https://bachduongsolutions.github.io/scalefile/"
 locale = "en-US"
 title = "ScaleFile — Smart Scale to .FIT & .CSV"
 enableRobotsTXT = true

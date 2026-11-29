@@ -19,7 +19,7 @@ Need help with **ScaleFile** or **ScaleFile Personal**? Check the quick guide be
 2. Open [Garmin Connect Web — Import Data](https://connect.garmin.com/modern/import-data) in your browser (or tap the **Import** button inside ScaleFile).
 3. Drag and drop or select your exported `.fit` file and click **Import Data**. Your weight and body composition metrics will appear in Garmin Connect immediately.
 
-*(Prefer fully automatic upload on Android without manual import? Check out [ScaleFile Personal (APK)](/personal/).)*
+*(Prefer fully automatic upload on Android without manual import? Check out [ScaleFile Personal (APK)](../personal/).)*
 
 ## Supported Smart Scales
 
@@ -32,5 +32,5 @@ Need help with **ScaleFile** or **ScaleFile Personal**? Check the quick guide be
 ## Contact & Legal
 
 - Email: [support@pinetreestudio.com](mailto:support@pinetreestudio.com)
-- [Privacy Policy](/privacy-policy/)
-- [ScaleFile Personal APK](/personal/)
+- [Privacy Policy](../privacy-policy/)
+- [ScaleFile Personal APK](../personal/)
