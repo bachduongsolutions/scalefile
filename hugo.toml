@@ -15,7 +15,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
   # Store & APK Download Links (update anytime in one place)
   playStoreUrl = "https://play.google.com/store/apps/details?id=com.pinetreestudio.scalefile"
   appStoreUrl = ""
-  personalApkUrl = "https://drive.google.com/file/d/1jf7SXYFAnEhg1OEBtUWwv8_VsJz_VJsE/view?usp=sharing"
+  personalApkUrl = "https://bachduongsolutions.github.io/scalefile/downloads/ScaleFire-AutoSync-Personal-v1.0.0.apk"
   personalApkVersion = "v1.0.0"
   personalApkMinAndroid = "Android 8.0+ (API 26)"
 
